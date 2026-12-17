@@ -1,0 +1,10 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // El catàleg és públic per a la web; només la propietària l'edita des de Firebase Console.
+    match /llavors/{seedId} {
+      allow read: if true;
+    }
+  }
+}

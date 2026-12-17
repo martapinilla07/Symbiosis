@@ -1,0 +1,5 @@
+[
+  { "id": 1, "alias": "fulla_que_escolta", "seed": "Falguera", "note": "Avui ha crescut cap a la finestra.", "emoji": "🌱", "mood": "tranquil·la", "color": "sage" },
+  { "id": 2, "alias": "sol_de_mati", "seed": "Gira-sol", "note": "Li he posat una cançó lenta.", "emoji": "🌻", "mood": "contenta", "color": "ochre" },
+  { "id": 3, "alias": "arrels_en_xarxa", "seed": "Monstera", "note": "Una planta veïna m'ha enviat un senyal.", "emoji": "🍃", "mood": "curiosa", "color": "moss" }
+]
