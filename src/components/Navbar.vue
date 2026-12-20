@@ -28,7 +28,7 @@ const garden = useGarden()
           <IconGarden class="nav-link-icon" /> El jardí
         </RouterLink>
         <RouterLink class="nav-link" to="/comunitat" :class="{ active: route.name === 'community' }">
-          <IconCommunity class="nav-link-icon" /> Comunitat <span class="nav-count">{{ garden.communityPlants.length + garden.messages.value.length }}</span>
+          <IconCommunity class="nav-link-icon" /> Comunitat <span class="nav-count">{{ garden.communityPlants.length }}</span>
         </RouterLink>
         <RouterLink class="nav-link" to="/sobre" :class="{ active: route.name === 'about' }">Sobre el projecte</RouterLink>
       </nav>

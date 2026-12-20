@@ -19,6 +19,7 @@ export function useGarden() {
     resetGardenClock: store.resetGardenClock,
     chooseSeed: store.chooseSeed,
     waterPlant: store.waterPlant,
+    applyStimulus: store.applyStimulus,
     toggleMusic: store.toggleMusic,
     sendMessage: store.sendMessage,
     startAgain: store.startAgain,

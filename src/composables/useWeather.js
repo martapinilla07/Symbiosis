@@ -5,7 +5,7 @@ import { requestWeatherJson } from '../services/weatherApi'
 const latitude = 41.6176
 const longitude = 0.6200
 
-const weather = ref(null)
+export const weather = ref(null)
 const weatherLoading = ref(false)
 const weatherError = ref('')
 let requestInFlight = false
@@ -41,7 +41,7 @@ async function loadWeather() {
   url.search = new URLSearchParams({
     latitude: String(latitude),
     longitude: String(longitude),
-    current: 'temperature_2m,weather_code',
+    current: 'temperature_2m,weather_code,is_day,cloud_cover,shortwave_radiation',
     timezone: 'Europe/Madrid',
   }).toString()
 
@@ -54,6 +54,9 @@ async function loadWeather() {
       updatedAt: data.current.time,
       source: 'Open-Meteo',
       weatherCode: data.current.weather_code,
+      isDay: data.current.is_day === 1,
+      cloudCover: data.current.cloud_cover,
+      radiation: data.current.shortwave_radiation,
     }
   } catch (error) {
     weatherError.value = error.message || 'No s’han pogut carregar les dades del temps.'

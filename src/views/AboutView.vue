@@ -12,11 +12,12 @@ import leafGarden from '../assets/images/leaf-garden.svg'
         <p class="about-lead">Les plantes són éssers vius que també es relacionen.</p>
         <img class="about-illustration" :src="leafGarden" alt="" aria-hidden="true" />
       </div>
-      <p>Symbiosis és una experiència de net.art on cada persona tria una llavor, acompanya el creixement d'una planta i descobreix les plantes d'altres visitants. Regar, compartir música i enviar senyals són maneres petites d'imaginar una relació amb la natura.</p>
+      <p>Symbiosis és una experiència de net.art on cada persona tria una llavor, acompanya el creixement d'una planta i explora les plantes veïnes. Regar, compartir música i enviar senyals són maneres petites d'imaginar una relació amb la natura.</p>
       <h2>Com funciona la web</h2>
-      <p>La interfície està construïda amb <strong>Vue 3</strong> i la navegació entre jardí, comunitat i aquesta pàgina es gestiona amb <strong>Vue Router</strong>. Les plantes i les dades del temps que es mostren ara són exemples guardats en un fitxer JSON. L'estat de la teva planta es desa localment al navegador.</p>
-      <h2>Què falta per connectar</h2>
-      <p>La dada del temps és simulada i les plantes de la comunitat són de mostra. En una fase següent connectarem una API meteorològica; per compartir missatges i plantes entre dispositius caldrà afegir una base de dades.</p>
+      <p>La web utilitza Vue 3 i Vue Router. Les llavors es carreguen de Firestore i el temps de Lleida prové d’Open-Meteo. El progrés, el diari i els missatges es desen en aquest navegador. La xarxa de la comunitat utilitza plantes de mostra amb respostes simulades i no connecta visitants entre dispositius.</p>
+      <h2>Comunicació i experimentació</h2>
+      <p>La llum, l’aigua i el contacte influeixen en els processos de les plantes. El creixement del jardí és una simulació accelerada en què cada 30 segons amb el jardí visible compten com un dia. Els efectes de les paraules, la música i les converses són una interpretació artística. No hi ha evidència que les plantes entenguin el significat de les paraules humanes.</p>
+      <p>Obre les explicacions «Per què?» al jardí per conèixer cada estímul i consultar les fonts.</p>
       <div class="about-actions"><RouterLink class="primary-button" to="/">Torna al jardí <span aria-hidden="true">↗</span></RouterLink></div>
     </article>
   </section>
