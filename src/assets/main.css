@@ -294,7 +294,7 @@
 
 
 @media (max-width: 620px) {
-  .app-layout, .app-content, .view-content { min-width: 0; max-width: 100%; }
+  .app-layout, .app-content, .view-content { min-width: 0; max-width: 100%; overflow-x: clip; }
   .navbar-content, .site-navbar .main-nav { min-width: 0; max-width: 100%; }
   .site-navbar .main-nav { overflow: hidden; }
   .site-navbar .nav-link { min-width: 0; white-space: normal; text-align: center; }

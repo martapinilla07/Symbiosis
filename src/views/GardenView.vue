@@ -313,7 +313,7 @@ onUnmounted(() => { removeCanDragListeners(); document.removeEventListener('visi
 
 <style scoped>
 .garden-layout { align-items: start; }
-.plant-stage-card { position: sticky; top: 12px; }
+.plant-stage-card { position: sticky; top: 85px; }
 .right-rail { grid-template-rows: none; align-content: start; }
 .water-info { justify-self: start; border: 1px solid #aebfa7; border-radius: 8px; background: #eef2e8; color: #345d42; padding: 4px 8px; font-size: 12px; cursor: pointer; }
 .plant-motion { display: grid; place-items: center; }
@@ -341,7 +341,7 @@ onUnmounted(() => { removeCanDragListeners(); document.removeEventListener('visi
 @media (max-width: 620px) {
   .garden-layout { display: flex; flex-direction: column; }
   .plant-stage-card, .right-rail { width: 100%; }
-  .plant-stage-card { position: sticky; top: 0; z-index: 4; min-height: 290px; }
+  .plant-stage-card { position: sticky; top: 100px; z-index: 4; min-height: 290px; }
   .plant-illustration { bottom: 67px; width: 140px; height: 175px; }
   .plant-motion :deep(.plant-svg) { width: 130px; height: 170px; }
   .stage-caption { bottom: 48px; }
